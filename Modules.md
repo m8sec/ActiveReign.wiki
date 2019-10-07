@@ -15,4 +15,6 @@ activereign enum -u user01 -p Password123 -d demo.local -M user_hunter -o 'PROCE
 ```
 
 ### Handling Multiple Arguments
-```-M invoke_vnc -o 'IPADDRESS=192.168.1.2,PORT=5901,PASSWORD=TEST123'
+```
+-M invoke_vnc -o 'IPADDRESS=192.168.1.2,PORT=5901,PASSWORD=TEST123'
+```
