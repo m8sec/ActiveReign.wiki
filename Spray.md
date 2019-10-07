@@ -19,13 +19,17 @@ Example Output:
 
 
 ### Traditional Password Spray
+* Single Password
 ```
 activereign spray -U users.txt -p Summer2019 -d demo.local dc01.demo.local
 ```
+* Password File
 ```
 activereign spray -U users.txt -P passwords.txt -d demo.local dc01.demo.local
 ```
-By Default AR3 will use ```SMB``` to perform password spraying. However, when targeting a domain, users can perform password spraying attacks using the ```LDAP``` method as well.
+### Spray Methods
+By Default AR3 will use ```SMB``` to perform password spraying. However, when targeting a domain, users can perform password spraying attacks over ```LDAP``` as well.
+
 ```
 activereign spray -U users.txt -p Summer2019 -d demo.local -m ldap --ldap-srv dc01.demo.local dc01.demo.local
 ```
