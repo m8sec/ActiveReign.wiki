@@ -8,10 +8,10 @@ ActiveReign uses [IPParser](https://github.com/m8r0wn/ipparser) behind the scene
 
 AR3 can also perform LDAP queries on the domain to automatically import target systems:
 ```
-activereign enum -u jdoe -p Password2019 -d demo.local --ldap-srv dc01.demo.local {ldap}
+activereign enum -u jdoe -p Password2019 -d demo.local --ldap-srv dc01.demo.local --ldap
 ```
 ```
-activereign enum -u jdoe -p Password2019 --local-auth -id 1 --ldap-srv dc01.demo.local {ldap}
+activereign enum -u jdoe -p Password2019 --local-auth -id 1 --ldap-srv dc01.demo.local --ldap
 ```
 *If no ```--ldap-srv``` is provided, a DNS lookup will be performed on the domain name*
 
