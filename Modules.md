@@ -5,7 +5,7 @@ activereign enum -L
 ```
 ### Using Modules
 ```
-activereign enum -u user01 -p Password123 -d demo.local -M ironkatz 10.0.0.0/24
+activereign enum -u user01 -p Password123 -d demo.local -M ironkatz 10.0.0.1
 ```
 
 ### Using Modules with Arguments
