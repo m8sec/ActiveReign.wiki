@@ -2,7 +2,9 @@ Using the enum operation, users can execute code on a remote host using a number
 ```
 wmiexec (Default)
 smbexec
+atexec
 winrm   (Not for module execution)
+ssh     (Will use SSH for enumeration and code execution, no SMB)
 ```
 
 AR3 is able to further enhance these techniques by changing where the supporting files and command output is placed. This can come in handy depending on the system/VM AR3 is run from, or position on network:
