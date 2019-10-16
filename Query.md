@@ -47,5 +47,5 @@ activereign query -u user01 -p Password123 -d demo.local --ldap-srv dc01.demo.lo
 
 ### List ALL Groups and Members
 ```
-activereign query -u user01 -p Password123 -d demo.local --ldap-srv dc01.demo.local --groups -q "{all}"
+activereign query -u user01 -p Password123 -d demo.local --ldap-srv dc01.demo.local --groups -all
 ``` 
