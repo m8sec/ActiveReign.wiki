@@ -3,7 +3,7 @@ ActiveReign will create a new database for each [workspace](https://github.com/m
 The database is powerful feature of AR3 that can be use to maintain a record of group memberships, user access, and more! Additionally, a new ```--recon``` feature has been added to the ```query``` operation, which can perform full reconnaissance on the domain using LDAP and populate the database before any enumeration activity takes place.
 
 ### Inserting/Updating Credentials
-AR3 has the ability to extract credentials from the database and incorporate them into scanning actiivties. This is especially helpful when using ```{ldap}``` in the command line argument. Add a new domain user through the following command:
+AR3 has the ability to extract credentials from the database and incorporate them into scanning actiivties. This is especially helpful when using ```--ldap``` in the command line argument. Add a new domain user through the following command:
 ```
 activereign db -u user01 -p Password123 -d demo.local
 ```
