@@ -13,7 +13,7 @@ Example Output:
 [+] Removed User: user01 (BadPwd: 5)
 [+] Removed User: User02 (BadPwd: 4)
 [+] 15/17 users collected
-[*] Performing Password Spray @ 10-07-2019 13:52:41 [Users: 15] [Password: Password123] [Method: SMB]
+[*] Performing Password Spray @ 10-07-2019 13:52:41 [Users: 15] [Password: P*******] [Method: SMB]
 [+] DC01.demo.local             192.168.1.24    SMB              demo.local\Administrator        Password123  Adm!n
 ```
 
