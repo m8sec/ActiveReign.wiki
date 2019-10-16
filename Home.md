@@ -14,7 +14,7 @@ One of the most difficult parts of dropping into a new network is mapping the en
 
 * **[spray](https://github.com/m8r0wn/ActiveReign/wiki/Spray)** - whether for an initial set of credentials, or privilege escalation, AR3 can perform password spraying against hosts using local or domain authentication through various methods. Additionally, target users can be extracted from Active Directory using LDAP queries and compared against the domain's threshold to prevent lockouts using the tools domain password spray functionality.
 
-* **[shell](https://github.com/m8r0wn/ActiveReign/wiki/Shell)** - Uses the user-defined, or default, execution method to spawn an emulated shell on the target system. Keeps track of working directory for easy navigation.
+* **[shell](https://github.com/m8r0wn/ActiveReign/wiki/Shell)** - Uses the user-defined, or default, execution method to spawn a simulated shell on the target system. Keeps track of working directory for easy navigation and enhanced features such as file upload and download capabilities.
 
 * **[query](https://github.com/m8r0wn/ActiveReign/wiki/Query)** - This allows users to enumerate a domain, users, groups, group members, hosts, trusts relationships, and more through specialized LDAP queries. Users also have the ability to execute custom queries and extract additional attributes. 
 
