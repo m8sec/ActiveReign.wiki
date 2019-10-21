@@ -2,7 +2,7 @@ ActiveReign's code execution capabilities have been modified to create an emulat
 *Although PWD is tracked for easy browsing, the full file path is still required when referencing the file in a command*
 
 ```
-root@kali:/ActiveReign# python3 test.py shell -u Administrator -p password --local-auth 192.168.56.3
+root@kali:/ActiveReign# activereign shell -u Administrator -p password --local-auth 192.168.56.3
 [*] Shell Authentication: \Administrator (Password: p****) (Hash: False)
 [*] Initiating remote connection
 [+] Starting emulated shell (Host: 192.168.56.3) (User: WIN-T460\Administrator) (Method: wmiexec) (Fileless: False)
