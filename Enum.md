@@ -9,22 +9,22 @@ activereign enum -u user01 -p Password123 -d demo.local 10.0.0.0/24
 ### LDAP Enumeration
 Users can provide the ```--ldap``` argument in place of the target to enumerate all hosts on the domain. If no LDAP server is provided with ```--ldap-srv```, the program will perform a DNS lookup on the domain name. Depending on position, or to reduce time, it may be helpful to provide this value; but not required.
 ```
-activereign -u user01 -p Password123 -d demo.local --ldap
+activereign enum -u user01 -p Password123 -d demo.local --ldap
 ```
 
 Find and validate all end-of-life operating systems on the domain:
 ```
-activereign -u user01 -p Password123 -d demo.local --eol
+activereign enum -u user01 -p Password123 -d demo.local --eol
 ```
 
 ### Checking for Local Administrator Credential Reuse
 ```
-activereign -u Administrator -p SecretPassword --local-auth -id 1 --ldap-srv DC01.demo.local --ldap
+activereign enum -u Administrator -p SecretPassword --local-auth -id 1 --ldap-srv DC01.demo.local --ldap
 ```
 
 ### Enumerate Shares & Permissions on Target Hosts
 ```
-activereign -u user01 -p Password123 -d demo.local -s 10.0.0.0-100
+activereign enum -u user01 -p Password123 -d demo.local -s 10.0.0.0-100
 ```
 
 ### And More...
