@@ -27,12 +27,6 @@ Use the ```test_execution``` module to find out which execution method and techn
 activereign enum -u administrator -p Password123 --local-auth -M test_execution 10.0.0.2
 ```
 
-### Take Over Unused Network Share
-Use network location to store temp files
-```
-activereign -D enum -u Administrator -p Password123 --local-auth -x whoami --exec-ip 10.0.0.3 --exec-share TMP$ --exec-path "\\folder\\" 10.0.0.2
-```
-
 ### Send Output to Slack
 Add your Slack API key to the config.json file and add ```--slack``` to the command line arguments. This will send a copy of the command output to Slack.
 ```
