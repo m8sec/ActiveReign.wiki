@@ -52,9 +52,7 @@ Enumerating Options:
   --pass-pol            Enumerate password policy
   --loggedon            Enumerate logged on users
   --sessions            Enumerate active sessions
-  --services            Show running services
-  --services-all        Show all services
-  --tasklist            Show running processes
+  --services            List services & status
   -s, --sharefinder     Find open file shares & check access
 
 Gathering Credentials:
@@ -63,6 +61,7 @@ Gathering Credentials:
   --use-vss             Use the VSS method insead of default DRSUAPI
 
 WMI Query:
+  --tasklist            Show running processes
   --local-groups        List system local groups
   --local-members LOCAL_MEMBERS
                         List local group members
