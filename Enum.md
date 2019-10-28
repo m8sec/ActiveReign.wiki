@@ -33,7 +33,8 @@ optional arguments:
   -h, --help            show this help message and exit
   -t TIMEOUT            Connection timeout
   --refresh             Download/update PowerShell scripts
-  --gen-relay-list      Create a file of all hosts that dont require SMB
+  --gen-relay-list GEN_RELAY_LIST
+                        Create a file of all hosts that dont require SMB
                         signing
 
 Host Authentication:
@@ -57,6 +58,7 @@ Enumerating Options:
 
 Gathering Credentials:
   --sam                 Dump local SAM db
+  --lsa                 Extract LSA Secrets
   --ntds                Extract NTDS.dit file
   --use-vss             Use the VSS method insead of default DRSUAPI
 
@@ -87,7 +89,7 @@ Command Execution:
   --force-ps32          Run PowerShell command in a 32-bit process
   --no-obfs             Do not obfuscate PowerShell commands
   --exec-method EXEC_METHOD
-                        Code execution method {wmiexec, smbexec, winrm}
+                        Code execution method {wmiexec, smbexec, winrm, ssh}
   --exec-ip EXEC_IP     Set server used for code execution output
   --exec-share EXEC_SHARE
                         Set share used for code execution output
